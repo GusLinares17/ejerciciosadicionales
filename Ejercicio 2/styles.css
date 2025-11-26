@@ -1,18 +1,32 @@
 body {
   font-family: monospace;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;  
+  align-items: center;       
+  height: 100vh;            
+  margin: 0;
+  font-size: 18px;         
 }
 form {
-  margin: 20px;
+  text-align: center;        
 }
 input {
-  padding: 8px;
-  width: 200px;
+  padding: 10px;
+  width: 250px;             
   border: 1px solid #ccc;
+  font-size: 16px;          
 }
 input.error {
-  border: 2px solid red; 
+  border: 2px solid red;     
 }
 button {
-  padding: 10px 20px;
+  padding: 12px 25px;
+  font-size: 16px;
   cursor: pointer;
 }
+#mensaje {
+  margin-top: 20px;
+  font-size: 18px;          
+}
+
