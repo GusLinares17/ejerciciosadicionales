@@ -1,0 +1,18 @@
+body {
+  font-family: monospace;
+}
+form {
+  margin: 20px;
+}
+input {
+  padding: 8px;
+  width: 200px;
+  border: 1px solid #ccc;
+}
+input.error {
+  border: 2px solid red; 
+}
+button {
+  padding: 10px 20px;
+  cursor: pointer;
+}
