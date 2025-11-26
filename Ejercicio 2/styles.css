@@ -1,29 +1,32 @@
 body {
   font-family: monospace;
+  background-color: #00cccc;   
   display: flex;
-  flex-direction: column;
-  justify-content: center;  
-  align-items: center;       
-  height: 100vh;            
+  justify-content: center;     
+  align-items: center;          
+  height: 100vh;
   margin: 0;
-  font-size: 18px;         
+}
+#contenedor {
+  background: white;          
+  padding: 30px;
+  border-radius: 10px;         
+  box-shadow: 0 0 10px rgba(0,0,0,0.2); 
+  text-align: center;
+  width: 300px;              
 }
 h2 {
-  font-size: 32px;            
-  margin-bottom: 20px;        
-  text-align: center;
-}
-form {
-  text-align: center;        
+  font-size: 28px;
+  margin: 0 0 20px 0;
 }
 input {
   padding: 10px;
-  width: 250px;             
+  width: 90%;
   border: 1px solid #ccc;
-  font-size: 16px;          
+  font-size: 16px;
 }
 input.error {
-  border: 2px solid red;     
+  border: 2px solid red;
 }
 button {
   padding: 12px 25px;
@@ -32,6 +35,7 @@ button {
 }
 #mensaje {
   margin-top: 20px;
-  font-size: 18px;          
+  font-size: 18px;
 }
+
 
