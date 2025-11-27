@@ -1,15 +1,12 @@
 const btnMenu = document.getElementById("btnMenu");
 const menu = document.getElementById("menu");
-const contenedor = document.getElementById("contenedor");
+const dropdown = document.getElementById("dropdown");
 btnMenu.addEventListener("click", () => {
-  if (menu.style.display === "none" || menu.style.display === "") {
-    menu.style.display = "block";
-  } else {
-    menu.style.display = "none";
-  }
+  menu.style.display = "block";
 });
 document.addEventListener("click", (event) => {
-  if (!contenedor.contains(event.target) && menu.style.display === "block") {
+  if (!dropdown.contains(event.target)) {
     menu.style.display = "none";
   }
 });
+
